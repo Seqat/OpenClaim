@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T13:38:30Z",
-  "count": 41,
+  "generated_at": "2026-12-03T17:55:02Z",
+  "count": 40,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae",
@@ -55,19 +55,6 @@
       ]
     },
     {
-      "id": "amazon-amzn1.pg.item.6a6eac09-8806-4c39-95a2-c7cf131f89fc",
-      "title": "Kiborg",
-      "platform": "Amazon Luna / Prime",
-      "store_url": "https://luna.amazon.com/claims/kiborg-aga/dp/amzn1.pg.item.6a6eac09-8806-4c39-95a2-c7cf131f89fc?ingress=amzn&ref_=SM_Kiborg_S01_FGWP_CRWN",
-      "image_url": "https://m.media-amazon.com/images/I/61iIzNs8oiL._FMwebp_.jpg",
-      "end_date": "2026-12-02T23:59:59Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "redeem_amazon_app"
-      ]
-    },
-    {
       "id": "amazon-amzn1.pg.item.828a67e3-e1ec-4968-9719-afa81008da16",
       "title": "Radiolight",
       "platform": "Amazon Luna / Prime",
@@ -91,19 +78,6 @@
       "content_type": "game",
       "notices": [
         "redeem_amazon_app"
-      ]
-    },
-    {
-      "id": "amazon-amzn1.pg.item.1892b601-09dc-470b-9d62-7feac63376a3",
-      "title": "Trash Goblin",
-      "platform": "Amazon Luna / Prime",
-      "store_url": "https://luna.amazon.com/claims/trash-goblin-epic/dp/amzn1.pg.item.1892b601-09dc-470b-9d62-7feac63376a3?ingress=amzn&ref_=SM_TrashGoblin_S01_FGWP_CRWN",
-      "image_url": "https://m.media-amazon.com/images/I/61ltwQb4mLL._FMwebp_.jpg",
-      "end_date": "2026-12-02T23:59:59Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "redeem_epic"
       ]
     },
     {
@@ -146,28 +120,6 @@
       ]
     },
     {
-      "id": "epicgames-3857",
-      "title": "Bread and Fred",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/bread-and-fred-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b0857f437cbd.jpg",
-      "end_date": "2026-12-03T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
-      "id": "epicgames-3852",
-      "title": "Contractor: The Clean Up Part 2",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/contractor-the-clean-up-part-2-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6afc554f06761.jpg",
-      "end_date": "2026-12-02T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
       "id": "epicgames-3373",
       "title": "Dominion Synergy Gift Pack",
       "platform": "Epic Games",
@@ -194,12 +146,34 @@
       ]
     },
     {
-      "id": "epicgames-3856",
-      "title": "Firestone: Free $100 Welcome Gift",
+      "id": "epicgames-3825",
+      "title": "MAFIA HOTEL",
       "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/firestone-free-100-welcome-gift",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b08579a35b70.jpg",
-      "end_date": "2026-12-03T23:59:00Z",
+      "store_url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
+      "end_date": "2026-12-07T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3869",
+      "title": "Strange Antiquities",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg",
+      "end_date": "2026-12-10T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
+      "id": "steam-3868",
+      "title": "3on3 FreeStyle: 10th Anniversary Memory Pack",
+      "platform": "Steam",
+      "store_url": "https://www.gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-pack-steam-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b11719c6b265.jpg",
+      "end_date": "2026-12-29T23:59:00Z",
       "is_permanent": false,
       "content_type": "dlc",
       "notices": []
@@ -353,6 +327,17 @@
       "notices": [
         "alienware_arena"
       ]
+    },
+    {
+      "id": "steam-3867",
+      "title": "Edge of Memories - Legacy Costume Pack",
+      "platform": "Steam",
+      "store_url": "https://www.gamerpower.com/open/edge-of-memories-legacy-costume-pack-steam-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b116e6f89427.jpg",
+      "end_date": "2026-12-17T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "dlc",
+      "notices": []
     },
     {
       "id": "steam-3482",
