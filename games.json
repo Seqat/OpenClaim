@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T17:55:02Z",
-  "count": 40,
+  "generated_at": "2026-12-04T08:45:16Z",
+  "count": 43,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae",
@@ -13,6 +13,19 @@
       "content_type": "game",
       "notices": [
         "redeem_amazon_app"
+      ]
+    },
+    {
+      "id": "amazon-amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed",
+      "title": "Bloodshed",
+      "platform": "Amazon Luna / Prime",
+      "store_url": "https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?ingress=amzn&ref_=SM_Bloodshed_S01_FGWP_CRWN",
+      "image_url": "https://m.media-amazon.com/images/I/710FtQqfHkL._FMwebp_.jpg",
+      "end_date": "2027-01-06T23:59:59Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": [
+        "redeem_epic"
       ]
     },
     {
@@ -104,6 +117,19 @@
       "content_type": "game",
       "notices": [
         "redeem_gog"
+      ]
+    },
+    {
+      "id": "amazon-amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab",
+      "title": "Warhammer 40,000: Space Marine - Master Crafted Edition",
+      "platform": "Amazon Luna / Prime",
+      "store_url": "https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN",
+      "image_url": "https://m.media-amazon.com/images/I/61sYFwf9gdL._FMwebp_.jpg",
+      "end_date": "2027-01-06T23:59:59Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": [
+        "redeem_epic"
       ]
     },
     {
@@ -225,6 +251,19 @@
       "is_permanent": false,
       "content_type": "dlc",
       "notices": []
+    },
+    {
+      "id": "steam-3872",
+      "title": "DUNK Playtest",
+      "platform": "Steam",
+      "store_url": "https://www.gamerpower.com/open/dunk-playtest-steam-key-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b11d0c39fa77.jpg",
+      "end_date": "2026-12-06T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": [
+        "alienware_arena"
+      ]
     },
     {
       "id": "steam-3718",
