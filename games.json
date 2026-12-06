@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T01:31:36Z",
-  "count": 43,
+  "generated_at": "2026-12-06T12:57:19Z",
+  "count": 42,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae",
@@ -251,19 +251,6 @@
       "is_permanent": false,
       "content_type": "dlc",
       "notices": []
-    },
-    {
-      "id": "steam-3872",
-      "title": "DUNK Playtest",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/dunk-playtest-steam-key-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b11d0c39fa77.jpg",
-      "end_date": "2026-12-06T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "alienware_arena"
-      ]
     },
     {
       "id": "steam-3718",
