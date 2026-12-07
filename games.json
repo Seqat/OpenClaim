@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T06:46:47Z",
-  "count": 42,
+  "generated_at": "2026-12-07T21:29:44Z",
+  "count": 43,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae",
@@ -172,12 +172,12 @@
       ]
     },
     {
-      "id": "epicgames-3825",
-      "title": "MAFIA HOTEL",
+      "id": "epicgames-3873",
+      "title": "Julai",
       "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
-      "end_date": "2026-12-07T23:59:00Z",
+      "store_url": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
+      "end_date": "2026-12-14T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": []
@@ -189,6 +189,17 @@
       "store_url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
       "image_url": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg",
       "end_date": "2026-12-10T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3874",
+      "title": "Zi",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
+      "end_date": "2026-12-14T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": []
