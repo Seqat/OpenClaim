@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-10T02:34:13Z",
-  "count": 44,
+  "generated_at": "2026-12-10T19:19:30Z",
+  "count": 45,
   "games": [
+    {
+      "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
+      "title": "Abriss: Build to Destroy",
+      "platform": "Amazon Luna / Prime",
+      "store_url": "https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c?ingress=amzn&ref_=SM_AbrissBuildtoDestroy_S01_FGWP_CRWN",
+      "image_url": "https://m.media-amazon.com/images/I/71BlCQMmcSL._FMwebp_.jpg",
+      "end_date": "2027-01-13T23:59:59Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": [
+        "redeem_epic"
+      ]
+    },
     {
       "id": "amazon-amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae",
       "title": "Arcadia Fallen",
@@ -168,12 +181,12 @@
       "notices": []
     },
     {
-      "id": "epicgames-3869",
-      "title": "Strange Antiquities",
+      "id": "epicgames-3879",
+      "title": "Skull and Bones Deluxe Edition",
       "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg",
-      "end_date": "2026-12-10T23:59:00Z",
+      "store_url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
+      "end_date": "2026-12-17T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": []
