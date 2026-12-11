@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:19:30Z",
-  "count": 45,
+  "generated_at": "2026-12-11T07:39:15Z",
+  "count": 47,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -157,6 +157,28 @@
       "notices": [
         "dungeonloot_account"
       ]
+    },
+    {
+      "id": "epicgames-3881",
+      "title": "Dying Light - Hellraid",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/dying-light-hellraid-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b1b441ce355a.jpg",
+      "end_date": "2026-12-12T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "dlc",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3882",
+      "title": "Dying Light: The Beast - Action Hero Essentials",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/dying-light-the-beast-action-hero-essentials-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b1b4562127e4.jpg",
+      "end_date": "2026-12-12T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "dlc",
+      "notices": []
     },
     {
       "id": "epicgames-3873",
