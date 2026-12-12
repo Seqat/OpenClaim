@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T10:00:16Z",
-  "count": 47,
+  "generated_at": "2026-12-12T05:21:04Z",
+  "count": 46,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -269,17 +269,6 @@
       "notices": [
         "newsletter_signup"
       ]
-    },
-    {
-      "id": "steam-1302",
-      "title": "Call of Juarez: Gunslinger",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
-      "image_url": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
-      "end_date": "2026-12-11T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
     },
     {
       "id": "steam-3486",
