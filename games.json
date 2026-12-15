@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:09:30Z",
+  "generated_at": "2026-12-15T04:37:42Z",
   "count": 44,
   "games": [
     {
@@ -133,6 +133,17 @@
       ]
     },
     {
+      "id": "epicgames-3886",
+      "title": "Bunnyhop",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
+      "end_date": "2026-12-31T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
       "id": "epicgames-3373",
       "title": "Dominion Synergy Gift Pack",
       "platform": "Epic Games",
@@ -157,17 +168,6 @@
       "notices": [
         "dungeonloot_account"
       ]
-    },
-    {
-      "id": "epicgames-3873",
-      "title": "Julai",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
-      "end_date": "2026-12-14T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
     },
     {
       "id": "epicgames-3877",
@@ -198,17 +198,6 @@
       "store_url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
       "image_url": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
       "end_date": "2027-01-09T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
-      "id": "epicgames-3874",
-      "title": "Zi",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
-      "end_date": "2026-12-14T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": []
@@ -461,6 +450,19 @@
       "content_type": "dlc",
       "notices": [
         "amd_account"
+      ]
+    },
+    {
+      "id": "steam-3843",
+      "title": "Letter Quest: Grimm's Journey Remastered",
+      "platform": "Steam",
+      "store_url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
+      "end_date": "2026-12-15T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": [
+        "newsletter_signup"
       ]
     },
     {
