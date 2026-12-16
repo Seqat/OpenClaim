@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:37:42Z",
+  "generated_at": "2026-12-16T03:31:14Z",
   "count": 44,
   "games": [
     {
@@ -139,6 +139,17 @@
       "store_url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
       "image_url": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
       "end_date": "2026-12-31T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3887",
+      "title": "Courier of the Dead",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
+      "end_date": "2027-01-03T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": []
@@ -450,19 +461,6 @@
       "content_type": "dlc",
       "notices": [
         "amd_account"
-      ]
-    },
-    {
-      "id": "steam-3843",
-      "title": "Letter Quest: Grimm's Journey Remastered",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
-      "end_date": "2026-12-15T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "newsletter_signup"
       ]
     },
     {
