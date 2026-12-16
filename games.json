@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T15:08:54Z",
-  "count": 44,
+  "generated_at": "2026-12-16T22:56:05Z",
+  "count": 41,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -48,45 +48,6 @@
       "store_url": "https://luna.amazon.com/claims/clem-epic/dp/amzn1.pg.item.a5c7d537-4c60-4940-86b8-0d1c13db9163?ingress=amzn&ref_=SM_CLeM_S01_FGWP_CRWN",
       "image_url": "https://m.media-amazon.com/images/I/51tpmZnRBWL._FMwebp_.jpg",
       "end_date": "2026-12-23T23:59:59Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "redeem_epic"
-      ]
-    },
-    {
-      "id": "amazon-amzn1.pg.item.98d2b591-efd2-420f-928c-e7a9b409f67a",
-      "title": "Caravan SandWitch",
-      "platform": "Amazon Luna / Prime",
-      "store_url": "https://luna.amazon.com/claims/caravan-sandwitch-aga/dp/amzn1.pg.item.98d2b591-efd2-420f-928c-e7a9b409f67a?ingress=amzn&ref_=SM_CaravanSandWitch_S01_FGWP_CRWN",
-      "image_url": "https://m.media-amazon.com/images/I/61uVCnb+LJL._FMwebp_.jpg",
-      "end_date": "2026-12-16T23:59:59Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "redeem_amazon_app"
-      ]
-    },
-    {
-      "id": "amazon-amzn1.pg.item.208bb96b-9ae6-4538-a1ff-c1831794f1b5",
-      "title": "Jurassic World Evolution 2",
-      "platform": "Amazon Luna / Prime",
-      "store_url": "https://luna.amazon.com/claims/jurassic-world-evolution-2-epic/dp/amzn1.pg.item.208bb96b-9ae6-4538-a1ff-c1831794f1b5?ingress=amzn&ref_=SM_JurassicWorldEvolution2_S01_FGWP_CRWN",
-      "image_url": "https://m.media-amazon.com/images/I/61+FC1VB92L._FMwebp_.jpg",
-      "end_date": "2026-12-16T23:59:59Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "redeem_epic"
-      ]
-    },
-    {
-      "id": "amazon-amzn1.pg.item.828a67e3-e1ec-4968-9719-afa81008da16",
-      "title": "Radiolight",
-      "platform": "Amazon Luna / Prime",
-      "store_url": "https://luna.amazon.com/claims/radiolight-epic/dp/amzn1.pg.item.828a67e3-e1ec-4968-9719-afa81008da16?ingress=amzn&ref_=SM_Radiolight_S01_FGWP_CRWN",
-      "image_url": "https://m.media-amazon.com/images/I/612oXS4R8FL._FMwebp_.jpg",
-      "end_date": "2026-12-16T23:59:59Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": [
