@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T04:22:04Z",
-  "count": 45,
+  "generated_at": "2026-12-18T14:45:50Z",
+  "count": 46,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -229,6 +229,19 @@
       "end_date": null,
       "is_permanent": false,
       "content_type": "dlc",
+      "notices": [
+        "newsletter_signup"
+      ]
+    },
+    {
+      "id": "steam-2994",
+      "title": "Breathedge",
+      "platform": "Steam",
+      "store_url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
+      "end_date": "2026-12-19T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
       "notices": [
         "newsletter_signup"
       ]
