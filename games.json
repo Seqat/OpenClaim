@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T14:45:50Z",
-  "count": 46,
+  "generated_at": "2026-12-18T20:21:50Z",
+  "count": 48,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -166,23 +166,23 @@
       "notices": []
     },
     {
-      "id": "epicgames-3888",
-      "title": "My Time at Sandrock",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg",
-      "end_date": "2026-12-18T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
       "id": "epicgames-3877",
       "title": "PInlody Midnight Gold",
       "platform": "Epic Games",
       "store_url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
       "image_url": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
       "end_date": "2027-01-09T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3895",
+      "title": "PlateUp!",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
+      "end_date": "2026-12-19T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": []
@@ -451,6 +451,17 @@
       ]
     },
     {
+      "id": "steam-3897",
+      "title": "HITMAN WOA: The Undying Pack",
+      "platform": "Steam",
+      "store_url": "https://www.gamerpower.com/open/hitman-woa-the-undying-pack-steam-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b2575b8896ee.jpg",
+      "end_date": "2026-12-19T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "dlc",
+      "notices": []
+    },
+    {
       "id": "steam-3893",
       "title": "Nightholme Playtest",
       "platform": "Steam",
@@ -558,6 +569,17 @@
       "end_date": null,
       "is_permanent": false,
       "content_type": "dlc",
+      "notices": []
+    },
+    {
+      "id": "steam-3896",
+      "title": "Vampire Party",
+      "platform": "Steam",
+      "store_url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
+      "end_date": "2026-12-20T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
       "notices": []
     },
     {
