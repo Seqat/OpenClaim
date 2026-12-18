@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T20:21:15Z",
-  "count": 44,
+  "generated_at": "2026-12-18T04:22:04Z",
+  "count": 45,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -435,6 +435,19 @@
       "content_type": "dlc",
       "notices": [
         "amd_account"
+      ]
+    },
+    {
+      "id": "steam-3893",
+      "title": "Nightholme Playtest",
+      "platform": "Steam",
+      "store_url": "https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b24a3b918429.jpg",
+      "end_date": "2026-12-20T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": [
+        "alienware_arena"
       ]
     },
     {
