@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T13:54:27Z",
-  "count": 48,
+  "generated_at": "2026-12-19T19:36:05Z",
+  "count": 47,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -107,6 +107,17 @@
       ]
     },
     {
+      "id": "epicgames-3899",
+      "title": "1000xRESIST",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
+      "end_date": "2026-12-20T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
       "id": "epicgames-3886",
       "title": "Bunnyhop",
       "platform": "Epic Games",
@@ -177,17 +188,6 @@
       "notices": []
     },
     {
-      "id": "epicgames-3895",
-      "title": "PlateUp!",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
-      "end_date": "2026-12-19T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
       "id": "epicgames-3876",
       "title": "Wondering Heart",
       "platform": "Epic Games",
@@ -229,19 +229,6 @@
       "end_date": null,
       "is_permanent": false,
       "content_type": "dlc",
-      "notices": [
-        "newsletter_signup"
-      ]
-    },
-    {
-      "id": "steam-2994",
-      "title": "Breathedge",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
-      "end_date": "2026-12-19T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
       "notices": [
         "newsletter_signup"
       ]
