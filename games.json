@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T10:00:44Z",
-  "count": 46,
+  "generated_at": "2026-12-20T16:58:13Z",
+  "count": 44,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -107,17 +107,6 @@
       ]
     },
     {
-      "id": "epicgames-3899",
-      "title": "1000xRESIST",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
-      "end_date": "2026-12-20T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
       "id": "epicgames-3886",
       "title": "Bunnyhop",
       "platform": "Epic Games",
@@ -174,6 +163,17 @@
       "end_date": "2027-01-07T23:59:00Z",
       "is_permanent": false,
       "content_type": "dlc",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3901",
+      "title": "Graveyard Keeper",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg",
+      "end_date": "2026-12-21T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
       "notices": []
     },
     {
@@ -438,19 +438,6 @@
       ]
     },
     {
-      "id": "steam-3893",
-      "title": "Nightholme Playtest",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b24a3b918429.jpg",
-      "end_date": "2026-12-20T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "alienware_arena"
-      ]
-    },
-    {
       "id": "steam-42",
       "title": "Overstep Skin",
       "platform": "Steam",
@@ -545,17 +532,6 @@
       "end_date": null,
       "is_permanent": false,
       "content_type": "dlc",
-      "notices": []
-    },
-    {
-      "id": "steam-3896",
-      "title": "Vampire Party",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-      "end_date": "2026-12-20T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
       "notices": []
     },
     {
