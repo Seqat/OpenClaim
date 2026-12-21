@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:29:01Z",
+  "generated_at": "2026-12-21T17:39:40Z",
   "count": 44,
   "games": [
     {
@@ -129,6 +129,17 @@
       "notices": []
     },
     {
+      "id": "epicgames-3902",
+      "title": "Demonic Mahjong",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b294df24ad5d.jpg",
+      "end_date": "2026-12-22T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
       "id": "epicgames-3373",
       "title": "Dominion Synergy Gift Pack",
       "platform": "Epic Games",
@@ -163,17 +174,6 @@
       "end_date": "2027-01-07T23:59:00Z",
       "is_permanent": false,
       "content_type": "dlc",
-      "notices": []
-    },
-    {
-      "id": "epicgames-3901",
-      "title": "Graveyard Keeper",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg",
-      "end_date": "2026-12-21T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
       "notices": []
     },
     {
