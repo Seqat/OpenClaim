@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T11:04:56Z",
-  "count": 47,
+  "generated_at": "2026-12-22T18:53:13Z",
+  "count": 48,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -61,6 +61,19 @@
       "store_url": "https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b?ingress=amzn&ref_=SM_TheComa2BCatacomb_S01_FGWP_CRWN",
       "image_url": "https://m.media-amazon.com/images/I/61LTsmLFiOL._FMwebp_.jpg",
       "end_date": "2027-01-20T23:59:59Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": [
+        "redeem_epic"
+      ]
+    },
+    {
+      "id": "amazon-amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89",
+      "title": "Unrailed!",
+      "platform": "Amazon Luna / Prime",
+      "store_url": "https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?ingress=amzn&ref_=SM_Unrailed_S01_FGWP_CRWN",
+      "image_url": "https://m.media-amazon.com/images/I/61S4c5YWsIL._FMwebp_.jpg",
+      "end_date": "2027-01-25T23:59:59Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": [
@@ -129,17 +142,6 @@
       "notices": []
     },
     {
-      "id": "epicgames-3902",
-      "title": "Demonic Mahjong",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b294df24ad5d.jpg",
-      "end_date": "2026-12-22T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
       "id": "epicgames-3373",
       "title": "Dominion Synergy Gift Pack",
       "platform": "Epic Games",
@@ -151,6 +153,17 @@
       "notices": [
         "alienware_arena"
       ]
+    },
+    {
+      "id": "epicgames-3906",
+      "title": "Dungeon Clawler",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b2a9f4876bde.jpg",
+      "end_date": "2026-12-23T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
     },
     {
       "id": "epicgames-3293",
