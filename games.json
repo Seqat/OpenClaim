@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T01:59:23Z",
-  "count": 45,
+  "generated_at": "2026-12-22T11:04:56Z",
+  "count": 47,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -449,6 +449,19 @@
       ]
     },
     {
+      "id": "steam-3904",
+      "title": "Let My Family In Playtest",
+      "platform": "Steam",
+      "store_url": "https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b29eabd38e96.jpg",
+      "end_date": null,
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": [
+        "alienware_arena"
+      ]
+    },
+    {
       "id": "steam-42",
       "title": "Overstep Skin",
       "platform": "Steam",
@@ -493,6 +506,19 @@
       "store_url": "https://www.gamerpower.com/open/scallywags-playtest-steam-key-giveaway",
       "image_url": "https://www.gamerpower.com/offers/1b/6ac3f2b80d4cd.jpg",
       "end_date": null,
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": [
+        "alienware_arena"
+      ]
+    },
+    {
+      "id": "steam-3905",
+      "title": "Teach My Little Sister How To Drive Playtest",
+      "platform": "Steam",
+      "store_url": "https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b29ec75bb76f.jpg",
+      "end_date": "2026-12-31T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": [
