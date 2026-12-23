@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T11:15:14Z",
-  "count": 48,
+  "generated_at": "2026-12-23T18:45:58Z",
+  "count": 46,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -35,19 +35,6 @@
       "store_url": "https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?ingress=amzn&ref_=SM_Bloodshed_S01_FGWP_CRWN",
       "image_url": "https://m.media-amazon.com/images/I/710FtQqfHkL._FMwebp_.jpg",
       "end_date": "2027-01-06T23:59:59Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "redeem_epic"
-      ]
-    },
-    {
-      "id": "amazon-amzn1.pg.item.a5c7d537-4c60-4940-86b8-0d1c13db9163",
-      "title": "CLeM",
-      "platform": "Amazon Luna / Prime",
-      "store_url": "https://luna.amazon.com/claims/clem-epic/dp/amzn1.pg.item.a5c7d537-4c60-4940-86b8-0d1c13db9163?ingress=amzn&ref_=SM_CLeM_S01_FGWP_CRWN",
-      "image_url": "https://m.media-amazon.com/images/I/51tpmZnRBWL._FMwebp_.jpg",
-      "end_date": "2026-12-23T23:59:59Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": [
@@ -107,19 +94,6 @@
       ]
     },
     {
-      "id": "amazon-amzn1.pg.item.51cac85b-21fe-4e69-b048-3c70dfaf50d3",
-      "title": "Werewolf: The Apocalypse - Earthblood",
-      "platform": "Amazon Luna / Prime",
-      "store_url": "https://luna.amazon.com/claims/werewolf-the-apocalypse-earthblood-epic/dp/amzn1.pg.item.51cac85b-21fe-4e69-b048-3c70dfaf50d3?ingress=amzn&ref_=SM_WerewolfTheApocalypseEarthblood_S01_FGWP_CRWN",
-      "image_url": "https://m.media-amazon.com/images/I/61CX7s9IE1L._FMwebp_.jpg",
-      "end_date": "2026-12-23T23:59:59Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "redeem_epic"
-      ]
-    },
-    {
       "id": "epicgames-3886",
       "title": "Bunnyhop",
       "platform": "Epic Games",
@@ -155,17 +129,6 @@
       ]
     },
     {
-      "id": "epicgames-3906",
-      "title": "Dungeon Clawler",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b2a9f4876bde.jpg",
-      "end_date": "2026-12-23T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
       "id": "epicgames-3293",
       "title": "DungeonLoot: Open Beta Has Arrived!",
       "platform": "Epic Games",
@@ -187,6 +150,17 @@
       "end_date": "2027-01-07T23:59:00Z",
       "is_permanent": false,
       "content_type": "dlc",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3907",
+      "title": "Fortune Seller",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b2bf0e2338ad.jpg",
+      "end_date": "2026-12-24T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
       "notices": []
     },
     {
