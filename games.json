@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:29:22Z",
+  "generated_at": "2026-12-24T20:41:30Z",
   "count": 46,
   "games": [
     {
@@ -153,23 +153,23 @@
       "notices": []
     },
     {
-      "id": "epicgames-3907",
-      "title": "Fortune Seller",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b2bf0e2338ad.jpg",
-      "end_date": "2026-12-24T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
       "id": "epicgames-3877",
       "title": "PInlody Midnight Gold",
       "platform": "Epic Games",
       "store_url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
       "image_url": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
       "end_date": "2027-01-09T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3908",
+      "title": "Sea of Stars: Sunset Edition",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg",
+      "end_date": "2026-12-25T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": []
