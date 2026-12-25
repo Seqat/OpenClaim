@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:31:00Z",
+  "generated_at": "2026-12-25T21:09:17Z",
   "count": 46,
   "games": [
     {
@@ -116,6 +116,17 @@
       "notices": []
     },
     {
+      "id": "epicgames-3183",
+      "title": "DEATHLOOP",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
+      "end_date": "2026-12-26T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
       "id": "epicgames-3373",
       "title": "Dominion Synergy Gift Pack",
       "platform": "Epic Games",
@@ -159,17 +170,6 @@
       "store_url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
       "image_url": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
       "end_date": "2027-01-09T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
-      "id": "epicgames-3908",
-      "title": "Sea of Stars: Sunset Edition",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg",
-      "end_date": "2026-12-25T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": []
