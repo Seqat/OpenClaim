@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T21:09:17Z",
-  "count": 46,
+  "generated_at": "2026-12-26T04:56:34Z",
+  "count": 50,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -170,6 +170,39 @@
       "store_url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
       "image_url": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
       "end_date": "2027-01-09T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3916",
+      "title": "Path of Exile 2: Conquerors of Wraeclast Mystery Box",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b2f1005a7835.jpg",
+      "end_date": "2027-01-08T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "dlc",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3915",
+      "title": "The Seven Enchantments",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
+      "end_date": "2026-12-29T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3555",
+      "title": "Together After Dark",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+      "end_date": "2027-01-02T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": []
@@ -461,6 +494,17 @@
         "alienware_arena",
         "redeem_in_game"
       ]
+    },
+    {
+      "id": "steam-3916",
+      "title": "Path of Exile 2: Conquerors of Wraeclast Mystery Box",
+      "platform": "Steam",
+      "store_url": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b2f1005a7835.jpg",
+      "end_date": "2027-01-08T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "dlc",
+      "notices": []
     },
     {
       "id": "steam-40",
