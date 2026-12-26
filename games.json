@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:44:03Z",
+  "generated_at": "2026-12-26T19:57:52Z",
   "count": 50,
   "games": [
     {
@@ -116,17 +116,6 @@
       "notices": []
     },
     {
-      "id": "epicgames-3183",
-      "title": "DEATHLOOP",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
-      "end_date": "2026-12-26T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
       "id": "epicgames-3373",
       "title": "Dominion Synergy Gift Pack",
       "platform": "Epic Games",
@@ -203,6 +192,17 @@
       "store_url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
       "image_url": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
       "end_date": "2027-01-02T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3917",
+      "title": "UNBEATABLE",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b2fe5aef27a2.jpg",
+      "end_date": "2026-12-27T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": []
