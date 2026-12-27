@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:08:31Z",
+  "generated_at": "2026-12-27T20:27:06Z",
   "count": 50,
   "games": [
     {
@@ -153,6 +153,17 @@
       "notices": []
     },
     {
+      "id": "epicgames-3918",
+      "title": "Monument Valley 3",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b313689dea99.jpg",
+      "end_date": "2026-12-28T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
       "id": "epicgames-3877",
       "title": "PInlody Midnight Gold",
       "platform": "Epic Games",
@@ -192,17 +203,6 @@
       "store_url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
       "image_url": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
       "end_date": "2027-01-02T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
-      "id": "epicgames-3917",
-      "title": "UNBEATABLE",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b2fe5aef27a2.jpg",
-      "end_date": "2026-12-27T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": []
