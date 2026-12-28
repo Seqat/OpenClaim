@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T20:27:06Z",
-  "count": 50,
+  "generated_at": "2026-12-28T05:09:56Z",
+  "count": 51,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -208,6 +208,17 @@
       "notices": []
     },
     {
+      "id": "epicgames-3919",
+      "title": "Two Skateboards Driving Simulator",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b319c067c7f1.jpg",
+      "end_date": "2027-01-10T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
       "id": "epicgames-3876",
       "title": "Wondering Heart",
       "platform": "Epic Games",
@@ -259,7 +270,7 @@
       "platform": "Steam",
       "store_url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
       "image_url": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
-      "end_date": "2026-12-27T23:59:00Z",
+      "end_date": "2026-12-28T23:59:00Z",
       "is_permanent": false,
       "content_type": "dlc",
       "notices": []
