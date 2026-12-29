@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:04:20Z",
+  "generated_at": "2026-12-29T22:02:19Z",
   "count": 49,
   "games": [
     {
@@ -26,6 +26,19 @@
       "content_type": "game",
       "notices": [
         "redeem_epic"
+      ]
+    },
+    {
+      "id": "amazon-amzn1.pg.item.565cd1f5-0c9e-4c0a-94bc-24e6992e2cb9",
+      "title": "Construction Simulator 3",
+      "platform": "Amazon Luna / Prime",
+      "store_url": "https://luna.amazon.com/claims/construction-simulator-3-gog/dp/amzn1.pg.item.565cd1f5-0c9e-4c0a-94bc-24e6992e2cb9?ingress=amzn&ref_=SM_ConstructionSimulator3_S01_FGWP_CRWN",
+      "image_url": "https://m.media-amazon.com/images/I/61+LpQgABjL._FMwebp_.jpg",
+      "end_date": "2027-02-01T23:59:59Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": [
+        "redeem_gog"
       ]
     },
     {
@@ -79,17 +92,6 @@
       "notices": [
         "redeem_epic"
       ]
-    },
-    {
-      "id": "epicgames-609",
-      "title": "Alien: Isolation",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
-      "end_date": "2026-12-29T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
     },
     {
       "id": "epicgames-3886",
@@ -184,6 +186,17 @@
       "notices": []
     },
     {
+      "id": "epicgames-3920",
+      "title": "The Survivalists",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
+      "end_date": "2026-12-30T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
       "id": "epicgames-3555",
       "title": "Together After Dark",
       "platform": "Epic Games",
@@ -214,17 +227,6 @@
       "end_date": "2027-01-09T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
-      "notices": []
-    },
-    {
-      "id": "steam-3868",
-      "title": "3on3 FreeStyle: 10th Anniversary Memory Pack",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-pack-steam-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b11719c6b265.jpg",
-      "end_date": "2026-12-29T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "dlc",
       "notices": []
     },
     {
