@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T22:02:19Z",
-  "count": 49,
+  "generated_at": "2026-12-30T05:22:40Z",
+  "count": 47,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -172,17 +172,6 @@
       "end_date": "2027-01-08T23:59:00Z",
       "is_permanent": false,
       "content_type": "dlc",
-      "notices": []
-    },
-    {
-      "id": "epicgames-3915",
-      "title": "The Seven Enchantments",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
-      "end_date": "2026-12-29T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
       "notices": []
     },
     {
@@ -526,19 +515,6 @@
       "store_url": "https://www.gamerpower.com/open/scallywags-playtest-steam-key-giveaway",
       "image_url": "https://www.gamerpower.com/offers/1b/6ac3f2b80d4cd.jpg",
       "end_date": null,
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "alienware_arena"
-      ]
-    },
-    {
-      "id": "steam-3905",
-      "title": "Teach My Little Sister How To Drive Playtest",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b29ec75bb76f.jpg",
-      "end_date": "2026-12-31T23:59:00Z",
       "is_permanent": false,
       "content_type": "game",
       "notices": [
