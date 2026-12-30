@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:50:57Z",
+  "generated_at": "2026-12-30T21:52:44Z",
   "count": 47,
   "games": [
     {
@@ -94,6 +94,17 @@
       ]
     },
     {
+      "id": "epicgames-3922",
+      "title": "Another Crab's Treasure",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
+      "end_date": "2026-12-31T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
+      "notices": []
+    },
+    {
       "id": "epicgames-3886",
       "title": "Bunnyhop",
       "platform": "Epic Games",
@@ -172,17 +183,6 @@
       "end_date": "2027-01-08T23:59:00Z",
       "is_permanent": false,
       "content_type": "dlc",
-      "notices": []
-    },
-    {
-      "id": "epicgames-3920",
-      "title": "The Survivalists",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
-      "end_date": "2026-12-30T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
       "notices": []
     },
     {
