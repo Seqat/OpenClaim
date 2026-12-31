@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:02:55Z",
+  "generated_at": "2026-12-31T21:26:05Z",
   "count": 43,
   "games": [
     {
@@ -94,17 +94,6 @@
       ]
     },
     {
-      "id": "epicgames-3922",
-      "title": "Another Crab's Treasure",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
-      "end_date": "2026-12-31T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
-    },
-    {
       "id": "epicgames-3886",
       "title": "Bunnyhop",
       "platform": "Epic Games",
@@ -161,6 +150,17 @@
       "end_date": "2027-01-07T23:59:00Z",
       "is_permanent": false,
       "content_type": "dlc",
+      "notices": []
+    },
+    {
+      "id": "epicgames-3923",
+      "title": "PAYDAY 3",
+      "platform": "Epic Games",
+      "store_url": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
+      "image_url": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg",
+      "end_date": "2027-01-07T23:59:00Z",
+      "is_permanent": false,
+      "content_type": "game",
       "notices": []
     },
     {
