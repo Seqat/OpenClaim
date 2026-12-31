@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T21:52:44Z",
-  "count": 47,
+  "generated_at": "2026-12-31T05:27:27Z",
+  "count": 43,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -267,19 +267,6 @@
       "notices": []
     },
     {
-      "id": "steam-3718",
-      "title": "Deadswitch Combat Vehicle Bundle",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/deadswitch-combat-vehicle-bundle-steam-key-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6a5a2cda80145.jpg",
-      "end_date": null,
-      "is_permanent": false,
-      "content_type": "dlc",
-      "notices": [
-        "alienware_arena"
-      ]
-    },
-    {
       "id": "steam-3568",
       "title": "Deadswitch Combat: Soldier Bundle",
       "platform": "Steam",
@@ -343,19 +330,6 @@
       ]
     },
     {
-      "id": "steam-3716",
-      "title": "Dwarven Realms",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
-      "end_date": null,
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "alienware_arena"
-      ]
-    },
-    {
       "id": "steam-2835",
       "title": "EVERSPACE 2 Decal DLC",
       "platform": "Steam",
@@ -366,19 +340,6 @@
       "content_type": "dlc",
       "notices": [
         "alienware_arena"
-      ]
-    },
-    {
-      "id": "steam-3482",
-      "title": "Endless Space 2 - Untold Tales DLC",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/endless-space-2-untold-tales-dlc-steam-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/69822af34149c.jpg",
-      "end_date": null,
-      "is_permanent": false,
-      "content_type": "dlc",
-      "notices": [
-        "amplitude_account"
       ]
     },
     {
@@ -444,19 +405,6 @@
       "content_type": "dlc",
       "notices": [
         "amd_account"
-      ]
-    },
-    {
-      "id": "steam-3904",
-      "title": "Let My Family In Playtest",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b29eabd38e96.jpg",
-      "end_date": null,
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": [
-        "alienware_arena"
       ]
     },
     {
