@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T01:14:50Z",
-  "count": 43,
+  "generated_at": "2027-01-01T12:17:37Z",
+  "count": 41,
   "games": [
     {
       "id": "amazon-amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -92,17 +92,6 @@
       "notices": [
         "redeem_epic"
       ]
-    },
-    {
-      "id": "epicgames-3886",
-      "title": "Bunnyhop",
-      "platform": "Epic Games",
-      "store_url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-      "end_date": "2026-12-31T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "game",
-      "notices": []
     },
     {
       "id": "epicgames-3887",
@@ -254,17 +243,6 @@
       "notices": [
         "alienware_arena"
       ]
-    },
-    {
-      "id": "steam-2856",
-      "title": "DAVE THE DIVER - Godzilla Content Pack",
-      "platform": "Steam",
-      "store_url": "https://www.gamerpower.com/open/dave-the-diver-godzilla-content-pack-steam-giveaway",
-      "image_url": "https://www.gamerpower.com/offers/1b/664f58a123dcd.jpg",
-      "end_date": "2026-12-31T23:59:00Z",
-      "is_permanent": false,
-      "content_type": "dlc",
-      "notices": []
     },
     {
       "id": "steam-3568",
